@@ -95,6 +95,20 @@ AA AA AA AA AA AA AA AA ...                  ← 寫入成功 ✅
 - **Windows SPTI**：使用 `IOCTL_SCSI_PASS_THROUGH_DIRECT`，繞過檔案系統直接存取儲存裝置
 - **寫入保護**：在韌體主迴圈的 DMA 寫入流程中檢查保護旗標，開啟時跳過 NAND 寫入並回報警告
 
+## Hardware
+
+| 硬體 | 說明 |
+|---|---|
+| **SATA SSD 開發板** | 2.5 吋 SATA SSD，搭載 2 顆 Toshiba（Kioxia）NAND Flash（TH58TEG7DOJTA20），並引出 UART 除錯接腳 |
+| **USB 轉 SATA 轉接板** | 使用 JMicron USB-to-SATA 橋接晶片，負責供電與資料傳輸，在 Windows 上會辨識為 `JMicron Generic SCSI Disk Device` |
+| **UART 轉接線** | 連接 SSD 的除錯接腳，用來看韌體 log 和下指令（Baud rate 115200） |
+
+<p align="center">
+  <img src="images/ssd_board.png" height="260">
+  <img src="images/adapter_board.png" height="260">
+</p>
+<p align="center"><em>左：SATA SSD 開發板　右：USB 轉 SATA 轉接板</em></p>
+
 ## Tech Stack
 
 C · NAND Flash · FTL · SCSI · Windows Driver Kit (SPTI) · UART · MSYS
