@@ -70,7 +70,7 @@
 ```
 <p align="center">
   <img src="fig/mptool_2.png" width="380"><br>
-  <em>使用量產工具燒錄韌體</em>
+  <em>燒錄韌體至SSD中</em>
 </p>
 
 ### UART 指令
