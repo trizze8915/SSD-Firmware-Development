@@ -68,6 +68,10 @@
 ```
 修改韌體原始碼 → make 編譯產生韌體映像檔 → 用量產工具（MPTool）燒錄到 SSD → 透過 UART 測試與除錯
 ```
+<p align="center">
+  <img src="fig/mptool_2.png" width="380"><br>
+  <em>使用量產工具燒錄韌體（圖片來源：課程講義）</em>
+</p>
 
 ### UART 指令
 
