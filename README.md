@@ -52,8 +52,8 @@
 | **UART 轉接線** | 連接 SSD 的除錯接腳，用來看韌體 log 和下指令（Baud rate 115200） |
 
 <p align="center">
-  <img src="fig/ssd_board.png" height="260">
-  <img src="fig/adapter_board.png" height="260">
+  <img src="fig/SSD.png" height="260">
+  <img src="fig/Bridge.png" height="260">
 </p>
 <p align="center"><em>左：SATA SSD 開發板　右：USB 轉 SATA 轉接板</em></p>
 
