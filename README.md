@@ -70,7 +70,7 @@
 ```
 <p align="center">
   <img src="fig/mptool_2.png" width="380"><br>
-  <em>使用量產工具燒錄韌體（圖片來源：課程講義）</em>
+  <em>使用量產工具燒錄韌體</em>
 </p>
 
 ### UART 指令
