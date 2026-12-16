@@ -17,12 +17,12 @@
 ```
    Windows Host                                    SSD
 ┌───────────────────┐    USB ─ SATA      ┌────────────────────────────┐
-│  SCSI CLI Tool    │ ── READ(16)  ───▶ │  Firmware                  │
-│  (spti.exe)       │ ── WRITE(16) ───▶ │  ├ Command Handler         │
+│  SCSI CLI Tool    │ ── READ(16)  ───▶ │  Firmware                   │
+│  (spti.exe)       │ ── WRITE(16) ───▶ │  ├ Command Handler          │
 └───────────────────┘                    │  ├ Write Protection Check  │
 ┌───────────────────┐       UART         │  ├ FTL (LBA → PBA)         │
 │  Serial Terminal  │ ◀───────────────▶ │  └ UART Command Channel    │
-│  (Tera Term)      │                    │               │             │
+│  (Tera Term)      │                    │              │             │
 └───────────────────┘                    │              ▼             │
                                          │         NAND Flash         │
                                          └────────────────────────────┘
