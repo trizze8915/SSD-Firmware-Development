@@ -112,7 +112,7 @@ spti.exe --disk <n> --write --lba <start> --sector_cnt <count> --data <hex>
 > ⚠️ `--disk` 一定要選 SSD 開發板，不要選到自己電腦的硬碟。
 
 <p align="center">
-  <img src="fig/writecommand1.png" width="380"><br>
+  <img src="fig/write_command1.jpg" width="380"><br>
   <em>Write command sample</em>
 </p>
 
